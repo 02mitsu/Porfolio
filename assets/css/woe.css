@@ -59,6 +59,11 @@
     color: #8c6642;
 }
 
+.meta-item span.es,
+.meta-item span.en {
+    color: inherit !important;
+}
+
 .project-description p {
     margin-bottom: 20px;
     font-size: 1.05rem;
@@ -212,4 +217,14 @@
 
 .project-gallery img:hover {
     filter: brightness(0.9); 
+}
+
+.prev-project span.es,
+.prev-project span.en {
+    color: inherit !important;
+}
+
+.next-project span.es,
+.next-project span.en {
+    color: inherit !important;
 }

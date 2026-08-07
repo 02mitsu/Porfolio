@@ -130,6 +130,18 @@
   filter: brightness(0.8); 
 }
 
+.portfolio-card .card-label span.es,
+.portfolio-card .card-label span.en {
+    color: inherit !important;
+    pointer-events: none !important; 
+    transition: color 0.3s ease;
+}
+
+.portfolio-card:hover .card-label span.es,
+.portfolio-card:hover .card-label span.en {
+    color: var(--accent-color) !important; 
+}
+
 .illustration-section {
     width: 100%;
     max-width: none;
@@ -146,6 +158,12 @@
     flex-shrink: 0;
     text-align: left;         
     font-size: 2.7rem;
+}
+
+.button span.es,
+.button span.en {
+    color: inherit !important;
+    pointer-events: none !important; 
 }
 
 @media (max-width: 768px) {

@@ -156,3 +156,90 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 });
+
+document.addEventListener('DOMContentLoaded', () => {
+    
+    const langToggleBtn = document.getElementById('lang-toggle');
+    const body = document.body;
+
+    // 1. Mirar si el usuario ya había elegido un idioma antes (memoria)
+    // Si no hay nada guardado, ponemos 'es' (español) por defecto
+    let currentLang = localStorage.getItem('siteLanguage') || 'es';
+
+    // 2. Función para aplicar el idioma a la web
+    function applyLanguage(lang) {
+        if (lang === 'en') {
+            body.classList.add('lang-en');
+            body.classList.remove('lang-es');
+            langToggleBtn.textContent = 'ES'; // El botón ahora ofrece cambiar a Español
+        } else {
+            body.classList.add('lang-es');
+            body.classList.remove('lang-en');
+            langToggleBtn.textContent = 'EN'; // El botón ahora ofrece cambiar a Inglés
+        }
+        // Guardar la elección en la memoria del navegador
+        localStorage.setItem('siteLanguage', lang);
+    }
+
+    // 3. Aplicar el idioma inicial al cargar la página
+    applyLanguage(currentLang);
+
+    // 4. ¿Qué pasa cuando hacemos clic en el botón?
+    if (langToggleBtn) {
+        langToggleBtn.addEventListener('click', () => {
+            // Si estaba en español, lo pasamos a inglés, y viceversa
+            currentLang = (currentLang === 'es') ? 'en' : 'es';
+            applyLanguage(currentLang);
+        });
+    }
+});
+
+document.addEventListener('DOMContentLoaded', () => {
+    
+    const langToggleBtn = document.getElementById('lang-toggle');
+    const body = document.body;
+
+    // Mirar si hay un idioma guardado, si no, español por defecto
+    let currentLang = localStorage.getItem('siteLanguage') || 'es';
+
+    // Función maestra que cambia TODO (textos y placeholders)
+    function applyLanguage(lang) {
+        
+        // 1. Cambiar las clases generales y el botón
+        if (lang === 'en') {
+            body.classList.add('lang-en');
+            body.classList.remove('lang-es');
+            if(langToggleBtn) langToggleBtn.textContent = 'ES'; 
+        } else {
+            body.classList.add('lang-es');
+            body.classList.remove('lang-en');
+            if(langToggleBtn) langToggleBtn.textContent = 'EN'; 
+        }
+        
+        // 2. MAGIA DE LOS PLACEHOLDERS GRISES
+        // Busca todo lo que tenga "data-es" y "data-en" escrito en el HTML
+        const inputs = document.querySelectorAll('[data-es][data-en]');
+        
+        inputs.forEach(input => {
+            if (lang === 'en') {
+                input.placeholder = input.getAttribute('data-en');
+            } else {
+                input.placeholder = input.getAttribute('data-es');
+            }
+        });
+
+        // 3. Guardar memoria
+        localStorage.setItem('siteLanguage', lang);
+    }
+
+    // Aplicar al cargar la página
+    applyLanguage(currentLang);
+
+    // Al hacer clic en el botón de idiomas
+    if (langToggleBtn) {
+        langToggleBtn.addEventListener('click', () => {
+            currentLang = (currentLang === 'es') ? 'en' : 'es';
+            applyLanguage(currentLang);
+        });
+    }
+});

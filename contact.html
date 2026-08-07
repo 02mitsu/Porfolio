@@ -21,16 +21,29 @@
 
     <nav class="main-nav">
         <div class="container nav-content">
-            <span class="logo">みつ。</span>
+            <a href="index.html" class="logo">みつ。</a>
             <ul class="nav-links">
-                <li><a href="index.html#portfolio">Portfolio✧˖°.</a></li>
-                <li><a href="index.html#about-me">About me✧˖°.</a></li>
+                <li><a href="index.html#portfolio">
+                     <span class="es">Porfolio✧˖°.</span>
+                     <span class="en">Portfolio✧˖°.</span>
+                 </a></li>
+                <li><a href="index.html#about-me" class="active">
+                     <span class="es">Sobre mi✧˖°.</span>
+                     <span class="en">About me✧˖°.</span>
+                 </a></li>
+                <li><a href="contact.html">
+                     <span class="es">Contáctame✧˖°.</span>
+                     <span class="en">Contact me✧˖°.</span>
+                 </a></li>
             </ul>
 
-            <button id="theme-toggle" class="theme-btn" aria-label="Cambiar tema">
-            <span class="theme-icon sun">࣪ ִֶָ✸.</span>
+            <div class="nav-buttons">
+        <button id="lang-toggle" class="lang-btn">EN</button>
+        <button id="theme-toggle" class="theme-btn" aria-label="Cambiar tema">
+            <span class="theme-icon sun">࣪࣪ ִֶָ✸.</span>
             <span class="theme-icon moon" style="display:none;">࣪ ִֶָ☾.</span> 
         </button>
+    </div>
 
         </div>
     </nav>
@@ -41,36 +54,59 @@
                 
                 <div class="contact-form-wrapper">
                     <h2>
-                        Let's create magic together ଳ ‧₊˚
+                        <span class="es"> Creemos magia juntos ଳ ‧₊˚</span>
+                        <span class="en"> Let's create magic together ଳ ‧₊˚</span>
                     </h2>
                     
                     <p class="contact-intro">
-                        Do you have a project in mind or just want to say hi? 
+                        <span class="es">¿Tienes un proyecto en mente o solo quieres saludar? 
+                        Rellena el formulario o envíame un correo a 
+                        <strong>02mitsu.art@gmail.com</strong></span>
+                        <span class="en">Do you have a project in mind or just want to say hi? 
                         Fill out the form below or send me an email at 
-                        <strong>02mitsu.art@gmail.com</strong>
+                        <strong>02mitsu.art@gmail.com</strong></span>
                     </p>
 
-                    <form class="styled-form" action="https://formspree.io/f/xwvkaebd" method="POST">
-                        <div class="form-group">
-                            <label for="name">Name</label>
-                            <input type="text" id="name" name="name" placeholder="Your name" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="email">Email</label>
-                            <input type="email" id="email" name="email" placeholder="your@email.com" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="message">Message</label>
-                            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
-                        </div>
-                        <button type="submit" class="button pill-btn submit-btn">Send Message</button>
-                    </form>
+                   <form class="styled-form" action="https://formspree.io/f/xwvkaebd" method="POST">
+    <div class="form-group">
+        <label for="name">
+            <span class="es">Nombre</span>
+            <span class="en">Name</span>
+        </label>
+        <!-- Fíjate en los atributos data-es y data-en -->
+        <input type="text" id="name" name="name" data-es="Tu nombre" data-en="Your name" placeholder="Tu nombre" required>
+    </div>
+    
+    <div class="form-group">
+        <label for="email">
+            <span class="es">Correo electrónico</span>
+            <span class="en">Email</span>
+        </label>
+        <input type="email" id="email" name="email" data-es="tu@email.com" data-en="your@email.com" placeholder="tu@email.com" required>
+    </div>
+    
+    <div class="form-group">
+        <label for="message">
+            <span class="es">Mensaje</span>
+            <span class="en">Message</span>
+        </label>
+        <textarea id="message" name="message" rows="5" data-es="Cuéntame sobre tu proyecto..." data-en="Tell me about your project..." placeholder="Cuéntame sobre tu proyecto..." required></textarea>
+    </div>
+    
+    <button type="submit" class="button pill-btn submit-btn">
+        <span class="es">Enviar mensaje</span>
+        <span class="en">Send message</span>
+    </button>
+</form>
                     
                     <div class="social-links-contact">
-                        <h3>or find me here:</h3>
+                        <h3>
+                            <span class="es">o encuéntrame aquí:</span>
+                            <span class="en">or find me here:</span>
+                        </h3>
                         <div class="social-icons-row">
-                            <a href="https://www.instagram.com/02mitsu_/ "target="_blank">Instagram</a>
-                            <a href="https://www.artstation.com/mitsu02" target="_blank">ArtStation</a>
+                            <a href="https://www.instagram.com/02mitsu_/"target="_blank" rel="noopener noreferrer">Instagram</a>
+                            <a href="https://www.artstation.com/mitsu02" target="_blank" rel="noopener noreferrer">ArtStation</a>
                         </div>
                     </div>
                 </div>
@@ -91,7 +127,7 @@
     
     <footer class="main-footer">
         <div class="footer-text-container">
-            <p>© 2025 — みつ</p>
+            <p>© 2026 — みつ</p>
         </div>
     </footer>
 

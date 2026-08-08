@@ -62,14 +62,28 @@
 
 @media (max-width: 768px) {
     .illustration-grid {
-        grid-template-columns: 1fr; 
+       
+        grid-template-columns: repeat(3, 1fr); 
+        gap: 8px; 
+        grid-auto-flow: dense; 
     }
 
     .circle-highlight {
-        grid-column: auto;
-        width: 200px;     
-        height: 200px;
-        margin: 0 auto 20px auto; 
+      
+        grid-column: 2; 
+        width: 100%;     
+        height: auto;
+        aspect-ratio: 1 / 1;
+        margin: 0; 
+    }
+    
+    
+    .wide-item {
+        grid-column: span 2; 
+    }
+
+    .tall-item {
+        grid-row: span 2;
     }
 }
 

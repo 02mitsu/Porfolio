@@ -663,3 +663,32 @@ html {
         margin-right: 15px !important; 
     }
 }
+
+@media (max-width: 900px) {
+   
+    .nav-links {
+        gap: 8px !important; 
+    }
+    
+    .nav-links a {
+        font-size: 0.55rem !important; 
+        letter-spacing: -0.5px !important;
+    }
+
+   
+    .nav-buttons {
+        gap: 5px !important;
+    }
+    
+    .theme-btn {
+        width: 32px !important;
+        height: 32px !important;
+        font-size: 1rem !important;
+        margin-left: 0 !important;
+    }
+    
+    .lang-btn {
+        padding: 2px 4px !important;
+        font-size: 0.7rem !important;
+    }
+}

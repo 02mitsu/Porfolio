@@ -67,7 +67,8 @@
     .portfolio-card {
         display: block !important;
         width: 100% !important;
-        height: 200px !important;
+        height: auto !important; 
+        aspect-ratio: 2 / 3 !important; 
         margin: 0 !important;
         opacity: 1 !important; 
         transform: none !important;
@@ -97,29 +98,45 @@
     .vertical-marquee-container {
         order: 2 !important;
         width: 100% !important;
-        height: auto !important;
-        overflow: visible !important;
+        
+        
+        height: 450px !important; 
+        min-height: 450px !important;
+        max-height: 450px !important;
+        flex: 0 0 450px !important; 
+        
+       
+        position: relative !important;
+        overflow: hidden !important; 
+        clip-path: inset(0) !important; 
         display: block !important;
+        margin-bottom: 20px !important; 
     }
+    
     .vertical-marquee-track {
-        animation: none !important;
-        height: auto !important;
-        display: block !important;
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 12px !important;
+        width: 100% !important;
+        height: max-content !important; 
+        animation-duration: 40s !important;
     }
    
-    .bento-grid:nth-of-type(n+2) { display: none !important; }
-
+    .bento-grid:nth-of-type(n+2) { 
+        display: grid !important; 
+    }
     
     .bento-grid {
         display: grid !important;
-        grid-template-columns: repeat(4, 1fr) !important;
-        grid-auto-rows: 80px !important; 
-        gap: 8px !important;
+        grid-template-columns: repeat(2, 1fr) !important; 
+        grid-auto-rows: 42vw !important; 
+        grid-auto-flow: dense !important; 
+        gap: 12px !important;
         width: 100% !important;
         height: auto !important;
         padding: 0 !important;
+        margin: 0 !important; 
     }
-
     
     .grid-item {
         width: 100% !important;
@@ -128,25 +145,25 @@
     }
     
     .item-circle {
-    aspect-ratio: 1 / 1 !important;
-    width: auto !important;        
-    height: auto !important;        
-    border-radius: 50% !important;
-    overflow: hidden !important;
-    display: flex !important;
-    justify-content: center;
-    align-items: center;
+        width: 100% !important;        
+        height: 100% !important;       
+        border-radius: 50% !important;
+        overflow: hidden !important;
+        display: flex !important;
+        justify-content: center;
+        align-items: center;
     }
-
+    
     .item-circle img {
-    width: 100% !important;
-    height: 100% !important;
-    object-fit: cover !important; 
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important; 
     }
 
+   
     .item-wide { grid-column: span 2 !important; grid-row: span 1 !important; }
-    .item-tall { grid-column: span 1 !important; grid-row: span 3 !important; }
-    .item-square { grid-column: span 1 !important; grid-row: span 2 !important; }
+    .item-tall { grid-column: span 1 !important; grid-row: span 2 !important; }
+    .item-square { grid-column: span 1 !important; grid-row: span 1 !important; }
     .item-medium { grid-column: span 2 !important; grid-row: span 1 !important; }
 
    

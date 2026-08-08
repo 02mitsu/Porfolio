@@ -405,3 +405,22 @@
         font-size: 3rem;
     }
 }
+
+@media (max-width: 900px) {
+    
+   
+    .portfolio-card .card-label {
+        width: 85% !important; 
+        max-width: 85% !important;
+        box-sizing: border-box !important;
+        font-size: 0.75rem !important;
+        padding: 6px 10px !important; 
+        
+        white-space: normal !important; 
+        text-align: center !important;
+        
+       
+        left: 50% !important;
+        transform: translateX(-50%) !important;
+    }
+}

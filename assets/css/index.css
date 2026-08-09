@@ -716,23 +716,19 @@ html {
 
 
     @media (max-width: 900px) {
-
-    h1, h2, h3, 
+  
     .category-title, 
     .page-title, 
     .illustration-section h2, 
     .about-text h2,
-    .contact-form-wrapper h2 {
+    .contact-form-wrapper h2,
+    .about-title {
         white-space: normal !important; 
         overflow: visible !important; 
         text-overflow: clip !important; 
-      
         font-size: clamp(1.8rem, 8vw, 2.5rem) !important; 
-        
         line-height: 1.2 !important; 
         word-wrap: break-word !important; 
-        
-      
         text-align: center !important; 
     }
 }

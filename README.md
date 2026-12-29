@@ -49,4 +49,4 @@ Mitsu (みつ) Estudiante de Ilustración y Diseño Audiovisual @ UDIT
 **-Instagram:** @02mitsu_
 **-ArtStation:** Mitsu02
 
-© 2025 — みつ。 All Rights Reserved.
+© 2027 — みつ。 All Rights Reserved.

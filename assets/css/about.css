@@ -20,7 +20,7 @@
 .profile-frame {
     width: 100%;
     max-width: 300px;
-    aspect-ratio: 3/4; 
+     
     margin: 0 auto 30px auto;
     border-radius: 12px; 
     overflow: hidden;
